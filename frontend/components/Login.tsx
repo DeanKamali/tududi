@@ -290,6 +290,7 @@ const Login: React.FC = () => {
                         <div className="p-10 rounded-lg w-full max-w-2xl">
                             <h2 className="text-center text-2xl font-semibold text-gray-700 dark:text-gray-200 mb-12">
                                 Sign in to Acme's task board
+                                <span className="block mt-2 text-base font-normal text-gray-500">Plan the launch together</span>
                             </h2>
                             {successMessage && (
                                 <div className="mb-4 text-center text-green-600 dark:text-green-400">
