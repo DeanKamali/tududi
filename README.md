@@ -364,3 +364,7 @@ Join the tududi community:
 ---
 
 README created by [Chris Veleris](https://github.com/chrisvel) for `tududi`.
+
+## Demo
+
+This fork is deployed on [StackBlaze](https://www.stackblaze.com/docs/deploy/github) for a short walkthrough video.
